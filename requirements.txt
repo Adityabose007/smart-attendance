@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+opencv-contrib-python
+numpy<2
+onnx==1.16.1
+protobuf==4.25.5
+onnxruntime
+insightface
+mediapipe==0.10.21
+faiss-cpu
+PyJWT
+pytest
+httpx
